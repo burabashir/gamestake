@@ -1,0 +1,158 @@
+/* NAVBAR */
+
+.topbar {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 0 32px;
+    background: #0d1210;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.breadcrumb {
+    color: #8c9990;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.breadcrumb span {
+    margin: 0 9px;
+    color: #a3ff4f;
+}
+
+.top-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+}
+
+.avatar {
+    width: 39px;
+    height: 39px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    color: #071008;
+    background: #a3ff4f;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.user-profile strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.user-profile small {
+    display: block;
+    margin-top: 4px;
+    color: #849087;
+    font-size: 11px;
+}
+
+.user-profile button {
+    transition: 0.2s ease;
+}
+
+.user-profile button:hover {
+    color: #a3ff4f !important;
+    border-color: #a3ff4f !important;
+}
+
+.text-button,
+.primary-button {
+    min-height: 38px;
+    padding: 0 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.text-button {
+    color: #d1d8d2;
+    background: transparent;
+    border: 1px solid #303a33;
+}
+
+.text-button:hover {
+    color: #a3ff4f;
+    border-color: #a3ff4f;
+}
+
+.primary-button {
+    color: #071008;
+    background: #a3ff4f;
+    border: 1px solid #a3ff4f;
+}
+
+.primary-button:hover {
+    background: #b7ff79;
+    transform: translateY(-1px);
+}
+
+/* TABLET */
+
+@media (max-width: 850px) {
+    .topbar {
+        padding: 0 20px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+    .topbar {
+        min-height: 68px;
+        padding: 0 15px;
+        gap: 10px;
+    }
+
+    .breadcrumb {
+        font-size: 9px;
+        letter-spacing: 0.7px;
+    }
+
+    .user-profile {
+        gap: 8px;
+    }
+
+    .user-profile small {
+        display: none;
+    }
+
+    .avatar {
+        width: 34px;
+        height: 34px;
+    }
+
+    .user-profile strong {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 420px) {
+    .breadcrumb {
+        display: none;
+    }
+
+    .top-actions {
+        margin-left: auto;
+    }
+}

@@ -1,0 +1,451 @@
+.page-container {
+    min-height: 100vh;
+    background: #090c0b;
+    color: white;
+    padding: 50px;
+}
+
+.page-container h1 {
+    color: #a3ff4f;
+    font-size: 32px;
+}
+
+.page-container p {
+    color: #929b94;
+}
+
+.page-panel {
+    margin-top: 30px;
+    padding: 25px;
+    background: #111714;
+    border: 1px solid #26352b;
+    border-radius: 12px;
+}
+
+.page-panel a {
+    color: #a3ff4f;
+}
+
+.schedule-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+    max-width: 300px;
+}
+
+.schedule-actions button {
+    width: 100%;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.accept-button {
+    background-color: #16a34a;
+    color: white;
+}
+
+.reject-button {
+    background-color: #dc2626;
+    color: white;
+}
+
+/* Modern Challenges Filters */
+.challenge-filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.3fr;
+    gap: 14px;
+    margin: 28px 0 14px;
+    padding: 18px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 16px;
+}
+
+.challenge-filters input,
+.challenge-filters select {
+    width: 100%;
+    min-width: 0;
+    height: 48px;
+    padding: 0 15px;
+    color: inherit;
+    background: #171b25;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.challenge-filters input::placeholder {
+    color: #9299a8;
+}
+
+.challenge-filters input:focus,
+.challenge-filters select:focus {
+    border-color: #7c5cff;
+    background: #1c2030;
+    box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.16);
+}
+
+.challenge-filters select {
+    cursor: pointer;
+}
+
+.challenge-filters select option {
+    background: #171b25;
+    color: #ffffff;
+}
+
+.challenge-results-count {
+    margin: 12px 2px 20px;
+    color: #9299a8;
+    font-size: 13px;
+}
+
+@media (max-width: 750px) {
+    .challenge-filters {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 14px;
+    }
+
+    .challenge-filters input,
+    .challenge-filters select {
+        height: 46px;
+    }
+}
+
+/* MODERN MY MATCHES PAGE */
+
+.matches-page {
+    padding-bottom: 50px;
+}
+
+.matches-total {
+    padding: 12px 20px;
+    background: rgba(124, 92, 255, 0.10);
+    border: 1px solid rgba(124, 92, 255, 0.25);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.matches-total span,
+.match-number,
+.match-info-box span,
+.match-team>span,
+.match-deadline span {
+    color: #9299a8;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.matches-total strong {
+    font-size: 22px;
+    color: #a995ff;
+}
+
+.modern-matches-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: 22px;
+    margin-top: 28px;
+}
+
+.modern-match-card {
+    min-width: 0;
+    padding: 22px;
+    background: linear-gradient(145deg, #1b2030, #121620);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.modern-match-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(124, 92, 255, 0.45);
+}
+
+.modern-match-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.match-number {
+    color: #a995ff;
+}
+
+.modern-match-top h2 {
+    margin: 8px 0 4px;
+    font-size: 22px;
+}
+
+.modern-match-top p {
+    margin: 0;
+    color: #a0a7b5;
+    font-size: 13px;
+}
+
+.match-active-badge {
+    white-space: nowrap;
+    padding: 7px 11px;
+    color: #55d6a0;
+    background: rgba(53, 201, 137, 0.10);
+    border: 1px solid rgba(53, 201, 137, 0.2);
+    border-radius: 30px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.match-teams-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    padding: 19px 14px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 13px;
+}
+
+.match-team {
+    min-width: 0;
+}
+
+.match-team h3 {
+    overflow-wrap: anywhere;
+    margin: 9px 0 5px;
+    font-size: 16px;
+}
+
+.match-team small {
+    color: #9299a8;
+    font-size: 11px;
+}
+
+.match-versus {
+    color: #a995ff;
+    font-weight: 900;
+    font-size: 14px;
+}
+
+.match-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 17px 0;
+}
+
+.match-info-box {
+    min-width: 0;
+    padding: 13px;
+    background: rgba(255, 255, 255, 0.035);
+    border-radius: 11px;
+}
+
+.match-info-box strong {
+    display: block;
+    overflow-wrap: anywhere;
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.match-info-box.prize {
+    grid-column: 1 / -1;
+    background: rgba(53, 201, 137, 0.07);
+    border: 1px solid rgba(53, 201, 137, 0.13);
+}
+
+.match-info-box.prize strong {
+    color: #55d6a0;
+    font-size: 19px;
+}
+
+.match-extension-section {
+    padding: 17px;
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 13px;
+}
+
+.extension-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.extension-heading h3 {
+    margin: 0 0 5px;
+    font-size: 15px;
+}
+
+.extension-heading p {
+    margin: 0;
+    color: #9299a8;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.extension-used {
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: rgba(255, 174, 66, 0.1);
+    color: #ffbd69;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.extension-approvals {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 17px 0;
+    color: #9299a8;
+    font-size: 12px;
+}
+
+.extension-approvals .approved {
+    color: #55d6a0;
+}
+
+.extension-button {
+    width: 100%;
+    min-height: 43px;
+    padding: 10px 14px;
+    color: #c6baff;
+    background: rgba(124, 92, 255, 0.12);
+    border: 1px solid rgba(124, 92, 255, 0.3);
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.extension-button:hover:not(:disabled) {
+    background: rgba(124, 92, 255, 0.23);
+    border-color: #927aff;
+}
+
+.extension-button.approve {
+    color: #55d6a0;
+    background: rgba(53, 201, 137, 0.09);
+    border-color: rgba(53, 201, 137, 0.3);
+}
+
+.extension-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.extension-waiting {
+    color: #b5a5ff;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.match-deadline {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 16px;
+    padding-top: 13px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.match-deadline strong {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.view-match-button {
+    width: 100%;
+    min-height: 47px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 17px;
+    padding: 12px;
+    color: white;
+    background: linear-gradient(110deg, #7050e8, #8c63ff);
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.view-match-button:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.12);
+}
+
+.matches-empty {
+    margin-top: 35px;
+    padding: 55px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+}
+
+.matches-empty-icon {
+    font-size: 38px;
+    color: #a995ff;
+}
+
+.matches-empty h2 {
+    margin: 15px 0 8px;
+}
+
+.matches-empty p {
+    color: #9299a8;
+}
+
+.matches-empty button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    color: white;
+    background: #7655ed;
+    border: none;
+    border-radius: 9px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .matches-page .page-header {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .matches-total {
+        width: 100%;
+    }
+
+    .modern-match-card {
+        padding: 15px;
+    }
+
+    .match-teams-section {
+        gap: 7px;
+        padding: 14px 9px;
+    }
+
+    .match-team h3 {
+        font-size: 14px;
+    }
+}
